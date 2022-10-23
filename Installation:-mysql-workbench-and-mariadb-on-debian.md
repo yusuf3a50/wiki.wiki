@@ -14,6 +14,7 @@ sudo apt install snapd mariadb-server
 sudo snap install mysql-workbench-community
 ```
 
+
 Check that the mariadb service is running:
 
 `sudo service mariadb status`
@@ -57,4 +58,5 @@ In workbench, create and configure a new connection using the new user you just 
 8. Enter the password you used when setting up the new user, eg. pass_word
 9. When you first enter workbench, you will get a "Connection Warning" message saying that "Incompatible/nonstandard server version or connection detected..". This is just because you setup workbench with mariadb instead of mysql. Click the "Dont show this message again" and now you can finally get busy using workbench!
 
-N.B. Cant find the Output Area? Its definitely not hidden in View > Panels > Hide Output Area ? Try dragging up from just under the vertical scroll bar of the main area. And I mean about two pixels beneath(!) Behold you have discovered the Output Area!
+N.B. Cant find the Output Area? Its definitely not hidden in View > Panels > Hide Output Area ? Try dragging up from just under the vertical scroll bar of the main area. And I mean about two pixels beneath(!) Behold you have discovered the Output Area! See the cursors location and icon in the image below:
+![workbench secret output area](https://user-images.githubusercontent.com/95235745/197411327-64fe298d-ab43-4880-99b8-7248b7ad2625.png)
