@@ -42,6 +42,7 @@ In workbench, create and configure a new connection using the new user you just 
 7. If you get the following error follow this step:
 "Cannot Connect to Database Server.. An AppArmor profile prevents this sender from sending this message to this recipient...."
 `sudo snap connect mysql-workbench-community:password-manager-service :password-manager-service`
+
 [Instructions for this step are from here](https://blockdev.io/mysql-workbench-ubuntu-20-04-and-app-armor/)
 8. Enter the password you used when setting up the new user, eg. pass_word
 9. When you first enter workbench, you will get a "Connection Warning" message saying that "Incompatible/nonstandard server version or connection detected..". This is just because you setup workbench with mariadb instead of mysql. Click the "Dont show this message again" and now you can finally get busy using workbench!
