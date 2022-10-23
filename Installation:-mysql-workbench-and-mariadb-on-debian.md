@@ -33,11 +33,9 @@ Allow full control to that user:
 
 Reloading the privileges tables
 ```
-`MariaDB [(none)]> FLUSH PRIVILEGES;
+MariaDB [(none)]> FLUSH PRIVILEGES;
 MariaDB [(none)]> exit
 ```
-
-
 
 
 Run workbench with:
