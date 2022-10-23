@@ -1,0 +1,47 @@
+### Installation instructions for mysql-workbench and mariadb on debian
+
+We will use snap to install workbench. However, Debian comes configured to not use snap. Remove this preference by removing the following config file:
+
+`sudo rm /etc/apt/preferences.d/nosnap.pref`
+
+
+Install snap, workbench and mariadb:
+
+```
+sudo apt update
+sudo apt install snapd mariadb-server
+
+sudo snap install mysql-workbench-community
+```
+
+Check that the mariadb service is running:
+
+`sudo service mariadb status`
+
+Enter into the mariadb console:
+
+`sudo mariadb`
+
+Create a new user:
+```
+MariaDB [(none)]> create user 'user'@'localhost' identified by 'pass_word';
+MariaDB [(none)]> exit
+```
+
+Run workbench with:
+
+`mysql-workbench-community`
+
+In workbench, create and configure a new connection using the new user you just created:
+1. Next to MYSQL Connections, click the '+' icon
+2. Connection name: user
+3. Username: user
+4. Leave everything else as it is
+5. Click OK
+6. Click the new connection you just setup
+7. If you get the following error follow this step:
+"Cannot Connect to Database Server.. An AppArmor profile prevents this sender from sending this message to this recipient...."
+`sudo snap connect mysql-workbench-community:password-manager-service :password-manager-service`
+[Instructions for this step are from here](https://blockdev.io/mysql-workbench-ubuntu-20-04-and-app-armor/)
+8. Enter the password you used when setting up the new user, eg. pass_word
+9. When you first enter workbench, you will get a "Connection Warning" message saying that "Incompatible/nonstandard server version or connection detected..". This is just because you setup workbench with mariadb instead of mysql. Click the "Dont show this message again" and now you can finally get busy using workbench!
