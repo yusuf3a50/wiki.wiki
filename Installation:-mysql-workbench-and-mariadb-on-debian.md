@@ -23,10 +23,22 @@ Enter into the mariadb console:
 `sudo mariadb`
 
 Create a new user:
+
+`MariaDB [(none)]> create user 'user'@'localhost' identified by 'pass_word';`
+
+
+Allow full control to that user:
+
+`MariaDB [(none)]> GRANT ALL PRIVILEGES ON * . * TO 'user'@'localhost';`
+
+Reloading the privileges tables
 ```
-MariaDB [(none)]> create user 'user'@'localhost' identified by 'pass_word';
+`MariaDB [(none)]> FLUSH PRIVILEGES;
 MariaDB [(none)]> exit
 ```
+
+
+
 
 Run workbench with:
 
