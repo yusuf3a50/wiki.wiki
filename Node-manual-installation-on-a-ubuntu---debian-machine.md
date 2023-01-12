@@ -14,6 +14,7 @@ deb-src https://deb.nodesource.com/node_16.x focal main
 `curl https://deb.nodesource.com/gpgkey/nodesource.gpg.key | sudo apt-key add -`
 
 3. Run:
+
 `sudo apt update`
 
 4. Now youre finally ready to install node:
