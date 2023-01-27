@@ -1,4 +1,4 @@
-- When you have multiple git accounts, the following setup automates git to push using the correct git account when in the relevant folder (eg. githubUsername1Folder.
+- When you have multiple git accounts, the following setup automates git to push using the correct git credentials when in the respective folder (eg. githubUsername1Folder/repositoryName1).
 
 - Create an SSH keypair and upload the public key to your github account(s) before setting up this configuration on your local machine
 
@@ -15,7 +15,6 @@
       process = git-lfs filter-process
       required = true
 ```
-
 
 ~/githubUsername1Folder/.gitconfig:
 ```
