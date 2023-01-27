@@ -8,6 +8,12 @@
   path = ~/git/githubUsername1Folder/.gitconfig
 [includeIf "gitdir:~/git/githubUsername2Folder/"]
   path = ~/git/githubUsername2Folder/.gitconfig
+
+[filter "lfs"]
+      clean = git-lfs clean -- %f
+      smudge = git-lfs smudge -- %f
+      process = git-lfs filter-process
+      required = true
 ```
 
 
