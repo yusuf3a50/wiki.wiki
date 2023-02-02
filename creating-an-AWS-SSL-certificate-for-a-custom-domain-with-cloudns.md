@@ -16,9 +16,10 @@ cloudns > select your custom domain > CNAME > Add new record >
   
   **Points to**: [_longhexadecimalstring2.alphabeticalstring.acm-validations.aws]
 (remove the full stop)
-    Hit **Save**!
 
-Validation from AWS' end takes between 5-60 minutes and will need you to refresh the page in order for you to find out the good news. So you really cant afford to use trial and error here!!! (hence why I documented it here)
+Hit **Save**!
+
+Validation from AWS' end usually takes between 5-30+ minutes and will need you to refresh the page in order for you to find out the good news. So you really cant afford to use trial and error here!!! (hence why I documented it here)
 
 **Value**: an alias that points to an AWS domain that ACM uses to automatically renew your certificate
 
