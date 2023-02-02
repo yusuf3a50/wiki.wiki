@@ -12,9 +12,11 @@ cloudns > select your custom domain > CNAME > Add new record >
   **Type**: CNAME
 
   **Host**: [_longhexadecimalstring1].customdomainname.com
+
 (remove the full stop and remove the customdomainname.com because cloudns already have this filled in for you)
   
   **Points to**: [_longhexadecimalstring2.alphabeticalstring.acm-validations.aws]
+
 (remove the full stop)
 
 Hit **Save**!
