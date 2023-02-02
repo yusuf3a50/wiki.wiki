@@ -29,8 +29,13 @@ Validation from AWS' end usually takes between 5-30+ minutes and will need you t
 
 Whilst the ACM certificate says it will expire in 45 days, ACM automatically renews your certificate as long as the certificate is in use and your CNAME record remains in place. 
 
+**Load balancing:**
+
+This is the next and very complicated thing you will need to set up.
+
+[I found this guide successful](https://hackernoon.com/getting-a-free-ssl-certificate-on-aws-a-how-to-guide-6ef29e576d22)
+
 Here are some more guides to setting it up:
 - https://medium.com/hackernoon/getting-a-free-ssl-certificate-on-aws-a-how-to-guide-6ef29e576d22
-- https://hackernoon.com/getting-a-free-ssl-certificate-on-aws-a-how-to-guide-6ef29e576d22
 - https://www.howtogeek.com/devops/how-to-setup-free-ssl-certificates-using-aws-load-balancers/
 
