@@ -39,3 +39,4 @@ Here are some more guides to setting it up:
 - https://medium.com/hackernoon/getting-a-free-ssl-certificate-on-aws-a-how-to-guide-6ef29e576d22
 - https://www.howtogeek.com/devops/how-to-setup-free-ssl-certificates-using-aws-load-balancers/
 
+It would be great to have it redirect all http traffic to https
