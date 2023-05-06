@@ -1,7 +1,13 @@
-Some commands to review and disable background services from autostarting and running in the background:
+Some commands to review and disable background services from autostarting and running in the background.
 
-```
-sudo systemctl --type service --state running #gives a proper list of services which are currently running
-systemctl stop some-service
-systemctl disable some-service
-```
+1. gives a proper list of services which are currently running:
+
+`sudo systemctl --type service --state running`
+
+2. stops service from running:
+
+`systemctl stop some-service`
+
+3. disables it from autostarting:
+
+`systemctl disable some-service`
