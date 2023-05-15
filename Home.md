@@ -1,1 +1,1 @@
-.
+This wiki has been migrated to markdown files within this repository itself
